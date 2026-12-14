@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动技术方案"
+  short_description: "分析移动端架构、接口和状态设计，给出可评审的技术方案与取舍。独立咨询只读，不启动开发。"
+  default_prompt: "使用 $mobile-architect 评估离线消息同步的设计与风险。"

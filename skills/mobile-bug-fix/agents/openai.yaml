@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端独立缺陷修复"
+  short_description: "明确要求修复 Android、iOS 或 HarmonyOS 独立实现缺陷时使用。只读调查和工作包内回归另行处理。"
+  default_prompt: "使用 $mobile-bug-fix 定位并修复指定移动端缺陷，验证原问题和受影响场景。"

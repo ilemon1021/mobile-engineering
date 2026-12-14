@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动研发调度"
+  short_description: "按移动端任务目标分流调查、设计、审查、修复、验证、性能优化、重构与多端协作，保留原需求门禁。"
+  default_prompt: "使用 $mobile-engineering 判断这项移动端任务的目标并按授权范围执行。"

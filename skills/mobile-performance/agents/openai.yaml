@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动性能优化"
+  short_description: "排查移动端启动、帧耗时、内存和耗电瓶颈。区分只读分析与获授权的性能改动，按同条件数据报告收益。"
+  default_prompt: "使用 $mobile-performance 定位首屏性能瓶颈并给出可复测的结论。"

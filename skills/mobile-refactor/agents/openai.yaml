@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端代码重构"
+  short_description: "在保持移动端外部行为与数据兼容的前提下设计或实施小步重构，核对调用方迁移和回归结果。"
+  default_prompt: "使用 $mobile-refactor 重构目标模块，保留现有行为并检查调用方。"

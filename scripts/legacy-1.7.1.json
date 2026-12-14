@@ -1,0 +1,10 @@
+{
+  "SKILL.md": "314e772ace08b561d138b351fbcf614c65e30932904ff0c4deb139539236fa91",
+  "agents/openai.yaml": "f05a047262fe3ebbc8a32097c0db8ffd91b851f260d7703d5a920156e8f8a9b6",
+  "provenance/skill-metadata.yaml": "2f2c1846aba8db645980307e658173e48c4536448328e996d82899221de72fa9",
+  "references/deliverables.md": "01b34d0e5aed84e7f73c911e60d15fab2def578bcfa969152cc6f6f8206200e7",
+  "references/design-handoff.md": "c2805b3974c39c56f0ddca8c327c3f5b6efdf952296f623a6fdf6008adb3a095",
+  "references/domain-docs.md": "7f43d158ad075c7aa64f0dcfe468d00a28e5af370d062e330cb41046a6184363",
+  "scripts/check_workpack.py": "02d22349f3c9d544e0ce8fc76283e9c1918e01a5a6db111c842efc91996f79aa",
+  "scripts/test_check_workpack.py": "4530b9fb1523f24057c1ce3bef7300de12876183d09c2b57630a606921e038ae"
+}

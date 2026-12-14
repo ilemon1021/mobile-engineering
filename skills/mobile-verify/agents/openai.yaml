@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端验证"
+  short_description: "按移动端验收标准和风险制定验证策略，按授权执行可复现检查，逐端区分实际结果、证据与未验证内容。"
+  default_prompt: "使用 $mobile-verify 核对当前功能的验证证据和剩余风险。"

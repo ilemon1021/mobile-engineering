@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端多角色协作"
+  short_description: "规划或协调获授权的移动端多角色工作，分配平台写入范围、检查冲突并汇总结果。可串行执行。"
+  default_prompt: "使用 $mobile-swarm 按已选平台规划协作，先核对共享文件与依赖。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端影响分析"
+  short_description: "评估移动端改动可能破坏的相邻功能、隐式依赖和回归范围，输出按风险排序的验证建议。"
+  default_prompt: "使用 $mobile-blast-radius 分析当前改动可能破坏的相邻场景。"

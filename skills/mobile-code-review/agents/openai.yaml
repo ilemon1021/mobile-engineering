@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动代码审查"
+  short_description: "审查移动端分支、提交或本地差异，按影响排序报告可复现的缺陷、行为回归和测试缺口。默认只读。"
+  default_prompt: "使用 $mobile-code-review 审查当前差异，优先找行为回归。"

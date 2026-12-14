@@ -1,0 +1,6 @@
+interface:
+  display_name: "移动端需求研发闭环 v1.9.0"
+  short_description: "显式调用与 HTML/MD 需求启动的七步移动研发流程，逐步产出文档并确认"
+  default_prompt: "使用 $mobile-feature-delivery，读取我指定的 HTML 或 Markdown 需求文档 和可选的样式 Prompt、截图或 Figma Frame 链接，确认目标端后开始七步研发流程，严格按步骤生成当前产物，在规定确认节点等待该版本获确认后再继续，不提前生成后续草稿。"
+policy:
+  allow_implicit_invocation: false

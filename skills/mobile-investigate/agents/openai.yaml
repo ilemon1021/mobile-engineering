@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端问题调查"
+  short_description: "只读调查 Android、iOS 或 HarmonyOS 项目结构、异常机制、代码路径与运行证据。仅解释或定位时使用。"
+  default_prompt: "使用 $mobile-investigate 只读排查移动端问题，列出证据和仍需确认的原因。"

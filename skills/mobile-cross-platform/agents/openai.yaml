@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端跨端一致性"
+  short_description: "对照已选 Android、iOS、HarmonyOS 的业务行为、界面、异常恢复与验证证据，识别跨端差异。"
+  default_prompt: "使用 $mobile-cross-platform 对照选定端的行为和证据，列出需要处理的差异。"
